@@ -1,2 +1,6 @@
 "Secure Banking Application"
+<<<<<<< HEAD
 "Security patch added"
+=======
+"Fraud detection algo added"
+>>>>>>> 9a2d188 (Second commit)
